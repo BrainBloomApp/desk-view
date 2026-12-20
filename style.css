@@ -12,7 +12,7 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: #daa85a;
+    background-color: #c38ab9;
     color: #362307;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
@@ -23,9 +23,7 @@ header p,
 footer p {
     margin: 4px 0;
 }
- 
 
- 
 aside {
     position: fixed;
     top: 0;
@@ -42,7 +40,7 @@ aside {
 aside h2 {
     margin: 0 0 12px;
 }
- 
+
 aside a {
     display: block;
     margin-top: 6px;
@@ -56,14 +54,14 @@ aside a:hover {
     background: #eedbb8;
     color: #362307;
 }
- 
+
 main {
     position: relative;
     width: 460px;
     height: 260px;
     margin: 170px auto;
 }
- 
+
 section {
     position: relative;
     z-index: 2;
@@ -75,7 +73,7 @@ section {
     border: 7px solid #362307;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
- 
+
 .notebook {
     width: 170px;
     height: 205px;
@@ -145,6 +143,7 @@ figcaption {
     font-weight: bold;
     font-size: 0.8rem;
 }
+
 .drawer {
     position: absolute;
     z-index: 1;
@@ -157,14 +156,14 @@ figcaption {
 
 #top-drawer {
     top: -24px;
-    left: 80px;
-    width: 300px;
-    height: 185px;
+    left: 20px;
+    width: 420px;
+    height: 250px;
     padding-top: 30px;
 }
 
 #top-drawer:hover {
-    transform: translateY(-135px);
+    transform: translateY(-185px);
 }
 
 #left-drawer {
